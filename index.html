@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>SSH | Sherzod Suvonov</title>
+    <style>
+        :root { --accent: #00d2ff; --yellow: #ffcc00; --glass: rgba(255, 255, 255, 0.08); }
+        * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+        body {
+            margin: 0; font-family: 'Inter', sans-serif;
+            background: linear-gradient(rgba(0,0,0,0.9), rgba(0,0,0,0.9)), url('https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?q=80&w=1000');
+            background-size: cover; background-position: center; background-attachment: fixed;
+            color: white; min-height: 100vh;
+        }
+        header {
+            position: sticky; top: 0; background: rgba(0,0,0,0.85); backdrop-filter: blur(20px);
+            padding: 12px 20px; display: flex; justify-content: space-between; align-items: center;
+            border-bottom: 1px solid rgba(255,255,255,0.1); z-index: 1000;
+        }
+        .ssh-box { background: white; color: black; padding: 6px 14px; border-radius: 10px; font-weight: 900; font-size: 20px; box-shadow: 0 0 15px rgba(255,255,255,0.3); }
+        .container { width: 92%; max-width: 500px; margin: 25px auto; }
+        .profile { text-align: center; margin-bottom: 35px; }
+        .profile img { width: 110px; height: 110px; border-radius: 50%; border: 3px solid white; margin-bottom: 15px; }
+        .s-btn, .card {
+            background: var(--glass); border-radius: 18px; padding: 18px; text-decoration: none; color: white; 
+            border: 1px solid rgba(255,255,255,0.1); transition: 0.2s; display: flex; align-items: center; margin-bottom: 12px;
+        }
+        .s-btn:active, .card:active {
+            background: var(--yellow) !important; color: black !important;
+            transform: scale(0.95); box-shadow: 0 0 30px rgba(255, 204, 0, 0.6);
+        }
+        .social-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="ssh-box">SSH</div>
+        <div style="font-size: 10px; font-weight: 800; color: #ff4b2b;">LIVE 🔴</div>
+    </header>
+    <div class="container">
+        <div class="profile">
+            <img src="https://via.placeholder.com/110" alt="Sherzod"> <h1 style="margin: 0; font-size: 26px;">Sherzod Suvonov</h1>
+            <p style="font-size: 12px; color: var(--accent);">Tashkent State University of Economics</p>
+        </div>
+        <div class="social-grid">
+            <a href="https://t.me/werrrzood" target="_blank" class="s-btn">✈️ Telegram</a>
+            <a href="https://instagram.com/werrrzood" target="_blank" class="s-btn">📸 Instagram</a>
+        </div>
+        <h3 style="font-size: 11px; color: var(--accent); margin-top: 25px;">LOYIHALAR</h3>
+        <a href="https://suvonov2310-a11y.github.io/SWA/" target="_blank" class="card">🎬 SWA Video Portal</a>
+        <a href="https://t.me/ChatAl_gptBot" target="_blank" class="card">🤖 ChatAl GPT Bot</a>
+        <a href="https://werrrzood.onrender.com" target="_blank" class="card">♟️ Online Shashka</a>
+    </div>
+</body>
+</html>
